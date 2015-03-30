@@ -16,3 +16,6 @@ Part 2.Added a new controller call Helloworld Controller:
 **HelloWorld(controller)/Welcome(action name) / id=?subject=playtime&Time=330(url inputs to parameters values)
 2. Default Controller is HomeController and Index()
 3.query strings andRoute data.. Query in url and from within the route data. I am thinking using route data to dynamically change the input parameters from with in the app.
+
+Part 3. Adding a view:
+1.What is a Shared view?-Like a master page or common views to display throughout website.The shared view I am using in my Application is
