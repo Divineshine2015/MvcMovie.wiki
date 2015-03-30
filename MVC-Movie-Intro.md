@@ -11,6 +11,8 @@ Questions To Answer On Wiki:
 2. My Localhost port is :60457
 3."About" link calls: About():ActionResults  "Contact" calls Contact():ActionResult
 
-Part 2 2.Added a new controller call Helloworld Controller:
+Part 2.Added a new controller call Helloworld Controller:
 1.Default route is set to HomeController, index method action and id = UrlParameter.Optional
 **HelloWorld(controller)/Welcome(action name) / id=
+2. Default Controller is HomeController and Index()
+3.
