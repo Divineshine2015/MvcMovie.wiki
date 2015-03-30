@@ -20,4 +20,4 @@ Part 2.Added a new controller call Helloworld Controller:
 Part 3. Adding a view:
 1.What is a Shared view?-Like a master page or common views to display throughout website.The shared view I am using in my Application is _Layout.
 2.
-3.@Html directive, is object that helps render html page of content code, Get and set elements.
+3.@Html directive, is object that helps render html page of content code, Get and set elements. The "ActionLink" creates a link on the page.
