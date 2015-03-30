@@ -13,6 +13,6 @@ Questions To Answer On Wiki:
 
 Part 2.Added a new controller call Helloworld Controller:
 1.Default route is set to HomeController, index method action and id = UrlParameter.Optional
-**HelloWorld(controller)/Welcome(action name) / id=
+**HelloWorld(controller)/Welcome(action name) / id=?subject=playtime&Time=330(url inputs to parameters values)
 2. Default Controller is HomeController and Index()
-3.
+3.query strings andRoute data.. Query in url and from within the route data. I am thinking using route data to dynamically change the input parameters from with in the app.
