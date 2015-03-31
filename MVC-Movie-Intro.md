@@ -30,3 +30,8 @@ Part 5. Adding Database connection:
 1.  linking the connection string settings to the DB location.
 2.Inside the webconfig file in Solution Explorer.
 3.The format is Name=" " "Data Source=" ";Security settings and providerName=" ".
+
+Part 6. Scaffolding Controllers:
+1.The View ()'s handle the field validation on the front end.
+2. IEnumerable< model.Movie> and repeats for displaying items in the Model/DB.
+3. MoviesController file has the DB file.
