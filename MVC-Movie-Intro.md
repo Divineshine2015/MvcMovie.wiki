@@ -25,3 +25,8 @@ Part 3. Adding a view:
 Part 4. Adding Model:
 1.DBContext<Movie>, gets,store and updates database objects.
 2. {get;set;} gets and sets properties of the class objects.
+
+Part 5. Adding Database connection:
+1.  linking the connection string settings to the DB location.
+2.Inside the webconfig file in Solution Explorer.
+3.The format is Name=" " "Data Source=" ";Security settings and providerName=" ".
