@@ -33,5 +33,5 @@ Part 5. Adding Database connection:
 
 Part 6. Scaffolding Controllers:
 1.The View ()'s handle the field validation on the front end.
-2. IEnumerable< model.Movie> and repeats for displaying items in the Model/DB.
-3. MoviesController file has the DB file.
+2. IEnumerable< model.Movie> and repeats for displaying items in the Model/DB using @foreach.
+3. App_Data folder; dbo.Movies in the MvcMovieContext/tables.
