@@ -35,3 +35,11 @@ Part 6. Scaffolding Controllers:
 1.The View ()'s handle the field validation on the front end.
 2. IEnumerable< model.Movie> and repeats for displaying items in the Model/DB using @foreach.
 3. App_Data folder; dbo.Movies in the MvcMovieContext/tables.
+
+Part 7:
+1.Http verb used to load the Edit form is GetPost.
+2.Http verb used to store updates is Post.
+3. @model MvcMovie.Models.Movie -->Lets view know that the model is type Movie
+   @Html.HiddenFor(model => model.ID)-->Looks for ID as a index reference that is hidden 
+   @Html.LabelFor(model => model.Title)-->is creating and Assigning text string to label
+   @Html.EditorFor(model => model.Title)-->is creating a input field for Property name Title.
