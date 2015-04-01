@@ -46,4 +46,5 @@ Part 7:
 
 Part 8:
 1. The Search function is using a Get. Not only because the function is defaulted with Get, but because its only displaying and not modifying.
-2.
+2. The controller dynamically adds the search query to the url string for you.
+3. The filter button is connected to ActionResult index method the function includes an if statement the looks at the searchbox for text and acts accordingly.
