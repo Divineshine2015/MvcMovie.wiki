@@ -43,3 +43,7 @@ Part 7:
    @Html.HiddenFor(model => model.ID)-->Looks for ID as a index reference that is hidden 
    @Html.LabelFor(model => model.Title)-->is creating and Assigning text string to label
    @Html.EditorFor(model => model.Title)-->is creating a input field for Property name Title.
+
+Part 8:
+1. The Search function is using a Get. Not only because the function is defaulted with Get, but because its only displaying and not modifying.
+2.
