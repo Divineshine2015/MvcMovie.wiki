@@ -49,5 +49,12 @@ Part 8:
 2. The controller dynamically adds the search query to the url string for you.
 3. The filter button is connected to ActionResult index method the function includes an if statement the looks at the searchbox for text and acts accordingly.
 
+Part 9:
+1. The seed method in the Configurations.cs file creates the Initial table and scaffolding.
+2. Having dup records can effect the storage size, effect some reports and poor design. Dup records could exist when there is a remake of a movie title, but the year would be different.
+3.add-migration and update-database command in the Package Manager Console window.
+
+Part 10:
+1.
 
 Looks good!
