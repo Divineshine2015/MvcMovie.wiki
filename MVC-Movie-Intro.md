@@ -55,6 +55,8 @@ Part 9:
 3.add-migration and update-database command in the Package Manager Console window.
 
 Part 10:
-1.
+1. DataAnnotations provides a built-in set of validation attributes.
+2.EntityValidationErrors from the movies property is not valid.
+3.@Html.ValidationMessageFor
 
 Looks good!
