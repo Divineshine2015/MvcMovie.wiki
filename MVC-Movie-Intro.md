@@ -59,4 +59,11 @@ Part 10:
 2.EntityValidationErrors from the movies property is not valid.
 3.@Html.ValidationMessageFor
 
-Looks good!
+Part 11:
+1. If the movie is not available/found the method HttpNotFound()is called and displays "HTTP Error 404.0 - Not Found---The resource you are looking for has been removed, had its name changed, or is temporarily unavailable.
+2.with the [httpPost, ActionName("Delete")] attribute; takes the ActionResult delete method and overloads it redirecting to the DeletecConfirm method where the ActionResults/ button actually deletes the record.
+3. By using the http attribute and setting the ActionName to point or assign the Url name.
+
+Feedback:
+Looks good! 
+Thanks Bill
